@@ -1,0 +1,10 @@
+const router = require("express").Router();
+const c = require("../controllers/batchController");
+const { protect } = require("../middleware/auth");
+const { allowRoles } = require("../middleware/roles");
+router.use(protect);
+router.get("/", allowRoles("ngo", "admin"), c.listActive);
+router.get("/mine", allowRoles("kitchen"), c.mine);
+router.post("/", allowRoles("kitchen"), c.create);
+router.delete("/:id", allowRoles("kitchen"), c.cancel);
+module.exports = router;

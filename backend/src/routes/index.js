@@ -1,0 +1,10 @@
+const router = require("express").Router();
+router.get("/health", (req, res) => res.json({ success: true, service: "MealMitra API" }));
+router.use("/auth", require("./authRoutes"));
+router.use("/batches", require("./batchRoutes"));
+router.use("/claims", require("./claimRoutes"));
+router.use("/admin", require("./adminRoutes"));
+router.use("/impact", require("./impactRoutes"));
+router.use("/meal-logs", require("./mealLogRoutes"));
+router.use("/forecast", require("./forecastRoutes"));
+module.exports = router;
