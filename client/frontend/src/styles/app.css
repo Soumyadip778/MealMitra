@@ -1,0 +1,24 @@
+.app { max-width: 920px; margin: 0 auto; padding: 16px; font-family: Inter, system-ui, sans-serif; color: #1d2a22; }
+.app.narrow { max-width: 440px; margin-top: 40px; }
+.app .bar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 16px; background: #14452f; color: #fff; border-radius: 12px; margin-bottom: 16px; }
+.app .bar button { background: #fff; }
+.app h3 { color: #14452f; margin: 24px 0 10px; }
+.app .panel { background: #fffdf6; border: 1px solid #e3e0d2; border-radius: 12px; padding: 16px; }
+.app .panel.col { display: flex; flex-direction: column; gap: 10px; }
+.app .panel.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; align-items: center; }
+.app .panel.warn { background: #fff4d6; display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.app input, .app select { padding: 10px; border: 1px solid #cfd8cf; border-radius: 8px; font: inherit; }
+.app button { padding: 9px 16px; border: 1px solid #cfd8cf; border-radius: 999px; background: #f1efe4; cursor: pointer; font: inherit; font-weight: 600; }
+.app button.primary { background: #14452f; color: #fff; border-color: #14452f; }
+.app button:disabled { opacity: .45; cursor: not-allowed; }
+.app .row { display: flex; align-items: center; gap: 12px; background: #fffdf6; border: 1px solid #e3e0d2; border-radius: 12px; padding: 12px 16px; margin-bottom: 8px; }
+.app .row > div { flex: 1; }
+.app .tag { padding: 4px 10px; border-radius: 999px; background: #e9f3e3; font-size: 13px; white-space: nowrap; }
+.app .tag.green { background: #d7f0d0; } .app .tag.amber { background: #ffe9b0; } .app .tag.red { background: #ffd2d2; }
+.app .err { color: #b3261e; margin: 0; font-size: 14px; }
+.app .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.app .stats div { background: #14452f; color: #fff; border-radius: 12px; padding: 14px; text-align: center; }
+.app .stats b { display: block; font-size: 22px; } .app .stats small { color: #cfe3d4; }
+@media (max-width: 600px) { .app .row { flex-wrap: wrap; } }
+.app .forecast .fc-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap; }
+.app .fc-chart { width: 100%; height: auto; margin: 12px 0 6px; }
